@@ -1,5 +1,5 @@
-## Interface: 110205, 110207, 120000, 120001, 120005
-## Version: v12.0.5
+## Interface: 120005, 120007, 120100
+## Version: v12.0.7
 ## Title: Amused2Death
 ## Notes: Functionality related to raiding and guild managemente
 ## Author: Bsl-Stormscale
